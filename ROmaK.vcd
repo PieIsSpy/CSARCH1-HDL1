@@ -1,0 +1,121 @@
+$date
+	Sun Mar 29 17:43:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	10ps
+$end
+$scope module dataflow_testbench $end
+$var wire 1 ! t_F $end
+$var reg 5 " t_input [4:0] $end
+$var integer 32 # i [31:0] $end
+$scope module F $end
+$var wire 1 ! F $end
+$var wire 1 $ W $end
+$var wire 1 % X $end
+$var wire 1 & Y $end
+$var wire 1 ' Z $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0'
+0&
+0%
+0$
+b1 #
+b0 "
+1!
+$end
+#1000
+1'
+b10 #
+b1 "
+#2000
+0!
+1&
+0'
+b11 #
+b10 "
+#3000
+1!
+1'
+b100 #
+b11 "
+#4000
+1%
+0&
+0'
+b101 #
+b100 "
+#5000
+1'
+b110 #
+b101 "
+#6000
+0!
+1&
+0'
+b111 #
+b110 "
+#7000
+1'
+b1000 #
+b111 "
+#8000
+1!
+1$
+0%
+0&
+0'
+b1001 #
+b1000 "
+#9000
+1'
+b1010 #
+b1001 "
+#10000
+0!
+1&
+0'
+b1011 #
+b1010 "
+#11000
+1!
+1'
+b1100 #
+b1011 "
+#12000
+1%
+0&
+0'
+b1101 #
+b1100 "
+#13000
+1'
+b1110 #
+b1101 "
+#14000
+0!
+1&
+0'
+b1111 #
+b1110 "
+#15000
+1'
+b10000 #
+b1111 "
+#16000
+1!
+0$
+0%
+0&
+0'
+b10001 #
+b0 "
